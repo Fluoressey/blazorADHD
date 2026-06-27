@@ -1,0 +1,23 @@
+<div class="type-card">
+    <img src="@ImagePath" alt="@ImageAlt" />
+    <div class="type-card-content">
+        <h3>@Title</h3>
+        <p>@Description</p>
+    </div>
+</div>
+
+@code {
+
+    [Parameter]
+    public required string Title { get; set; }
+
+    [Parameter]
+    public required string Description { get; set; }
+
+    [Parameter]
+    public required string ImagePath { get; set; }
+
+    [Parameter]
+    public required string ImageAlt { get; set; }
+
+}

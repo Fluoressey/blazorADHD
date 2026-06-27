@@ -1,0 +1,159 @@
+@inject HttpClient Http
+
+<main>
+
+    <span id="top"></span>
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container">
+            <h1>ADHD</h1>
+            <p>poznaj neuroatypowy mózg</p>
+        </div>
+    </section>
+
+    <!-- CYTAT -->
+    <section class="quote-section">
+        <div class="container">
+            <figure class="quote-box">
+                <blockquote cite="https://www.youtube.com/watch?v=SCAGc-rkIfo">
+                    ADHD to nie jest problem z wiedzą,<br /> co należy zrobić. To problem z robieniem tego, co się wie w momencie,<br /> gdy jest to potrzebne.
+                </blockquote>
+                <figcaption>
+                    — Dr Russell Barkley, <cite>z wykładu The 30 Essential Ideas</cite>
+                </figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <!-- DEFINICJA -->
+    <section class="definition" id="definition">
+        <div class="container definition-layout">
+            <div class="definition-image">
+                <img src="img/definition.png" alt="Ilustracja definicji ADHD" />
+            </div>
+            <div class="definition-text">
+                <h2>Znów zapomniałeś kluczy?</h2>
+                <p>
+                    Albo telefonu? Albo tego, po co właściwie wszedłeś do tego pokoju? Jeśli tak, to dobrze trafiłeś.
+                    <br /><br />
+                    ADHD (Attention Deficit Hyperactivity Disorder) to neurologiczne zaburzenie neurorozwojowe, które sprawia, że mózg inaczej zarządza uwagą, impulsami i aktywnością. Nie chodzi o brak chęci czy lenistwo - mózg osoby z ADHD dosłownie funkcjonuje inaczej, szczególnie w obszarach odpowiedzialnych za planowanie, skupienie i tzw. hamowanie, czyli zdolność do zatrzymania się i przemyślenia czegoś, zanim się to zrobi.
+                    <br /><br />
+                    Efekt? Klucze zawsze gdzieś znikają, ważny mail czeka na odpowiedź od trzech tygodni, a projekt, który miał zająć godzinę, zaczyna się o północy przed deadlinem.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- TYPY ADHD -->
+    <section class="adhd-types" id="adhd-types">
+        <div class="container">
+            <h2>Typy ADHD</h2>
+            <p>ADHD nie wygląda tak samo u każdego. Wyróżniamy trzy oficjalne typy, które różnią się między sobą dominującymi objawami, a każdy z nich może wyglądać zupełnie inaczej w codziennym życiu.</p>
+
+            @if (adhdTypes != null)
+            {
+                <div class="types-grid">
+                    @foreach (var typ in adhdTypes)
+                    {
+                        <AdhdTypeCard Title="@typ.Title"
+                                      Description="@typ.Description"
+                                      ImagePath="@typ.ImagePath"
+                                      ImageAlt="@typ.ImageAlt" />
+                    }
+                </div>
+            }
+        </div>
+    </section>
+
+    <!-- CECHY -->
+    <section class="characteristics" id="characteristics">
+        <div class="container">
+            <p>Choć każdy przypadek ADHD jest unikalny, istnieją wspólne mianowniki, które łączą większość osób neuroatypowych. Te pięć cech to kluczowe wyzwania, które wynikają z różnic w funkcjonowaniu układu dopaminergicznego i płatów czołowych mózgu.</p>
+            <ol class="char-list">
+                <li>
+                    <h3>Dysfunkcja wykonawcza</h3>
+                    <p>Fizyczna trudność z rozpoczęciem czynności, mimo szczerych chęci i świadomości terminów.</p>
+                </li>
+                <li>
+                    <h3>Ślepota czasowa</h3>
+                    <p>Postrzeganie czasu tylko jako „teraz" lub „nie teraz", co prowadzi do wiecznych spóźnień.</p>
+                </li>
+                <li>
+                    <h3>Hiperfokus</h3>
+                    <p>Stan całkowitego pochłonięcia interesującym zadaniem, aż do zapomnienia o jedzeniu czy śnie.</p>
+                </li>
+                <li>
+                    <h3>Dysregulacja emocjonalna</h3>
+                    <p>Odczuwanie wszystkiego „mocniej", od nagłej ekscytacji po głęboką frustrację.</p>
+                </li>
+                <li>
+                    <h3>Przebodźcowanie</h3>
+                    <p>Szybkie zmęczenie hałasem, intensywnym światłem lub nadmiarem informacji wokół.</p>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- MITY VS FAKTY -->
+    <section class="true_false" id="true_false">
+        <div class="container">
+            <h2>Mity vs Fakty</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Mit</th>
+                        <th>Fakt</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>ADHD to tylko wymówka dla niegrzecznych dzieci, z której się wyrasta.</td>
+                        <td>ADHD to neuroróżnorodność, która towarzyszy przez całe życie, a objawy pojawiają się również w dorosłości.</td>
+                    </tr>
+                    <tr>
+                        <td>To wynik błędów wychowawczych lub zbyt dużej ilości cukru w diecie.</td>
+                        <td>To zaburzenie neurorozwojowe o silnym podłożu genetycznym i biologicznym, niezależne od metod wychowawczych.</td>
+                    </tr>
+                    <tr>
+                        <td>Osoby z ADHD są po prostu leniwe i nie potrafią się postarać.</td>
+                        <td>To problem z dysfunkcją wykonawczą - mózg ma trudność z zarządzaniem energią i priorytetami, a nie z brakiem chęci.</td>
+                    </tr>
+                    <tr>
+                        <td>ADHD dotyczy tylko chłopców i objawia się głównie bieganiem.</td>
+                        <td>Kobiety i dziewczęta chorują równie często, ale ich objawy są trudniejsze do zauważenia.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- PODSUMOWANIE -->
+    <section class="summary">
+        <div class="container">
+            <h2>Twoja droga dopiero się zaczyna</h2>
+            <p>
+                Pamiętaj, że wiedza to pierwsze narzędzie do odzyskania kontroli. Niezależnie od tego, czy jesteś na etapie autorefleksji, czy masz już diagnozę w ręku - nie musisz przechodzić przez to sam.
+            </p>
+        </div>
+    </section>
+
+</main>
+
+@code {
+    AdhdType[]? adhdTypes;
+
+    protected override async Task OnInitializedAsync()
+    {
+        try
+        {
+            adhdTypes = await Http.GetFromJsonAsync<AdhdType[]>("sample-data/adhd-types.json");
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"Błąd ładowania typów ADHD: {ex.Message}");
+        }
+
+        if (adhdTypes is not { Length: > 0 })
+            adhdTypes = AdhdType.Defaults;
+    }
+}

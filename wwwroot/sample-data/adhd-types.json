@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Nieuważny",
+    "description": "Cisza pełna myśli. Trudność w filtrowaniu bodźców i częste „odpływanie" od rzeczywistości.",
+    "imagePath": "img/nieuwazny.png",
+    "imageAlt": "Typ Nieuważny"
+  },
+  {
+    "title": "Nadpobudliwy",
+    "description": "Energia bez hamulców. Manifestuje się jako fizyczny ruch lub nieustanna gonitwa myśli.",
+    "imagePath": "img/nadpobudliwy.png",
+    "imageAlt": "Typ Nadpobudliwy"
+  },
+  {
+    "title": "Mieszany",
+    "description": "Pełne spektrum. Dynamiczne połączenie rozproszonej uwagi z wysoką potrzebą stymulacji.",
+    "imagePath": "img/mieszany.png",
+    "imageAlt": "Typ Mieszany"
+  }
+]
